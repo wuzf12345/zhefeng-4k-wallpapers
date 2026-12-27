@@ -1,0 +1,38 @@
+{
+  "repo": "wuzf12345/zhefeng-4k-wallpapers",
+  "updated": "2026-12-27",
+  "scene": "中学教师 AI 培训 · 动态壁纸",
+  "sources": [
+    "https://haowallpaper.com",
+    "https://github.com/Game-Glide/glides-dotfiles"
+  ],
+  "ai_training_picks": [
+    { "id": "20250474973845056", "title": "极简线条 · 科技感", "resolution": "3840x2160", "size_mb": 17.77, "page": "https://haowallpaper.com/homeViewLook/20250474973845056", "cover": "https://img.haowallpaper.com/cache_file/2026_12_24_file/20250473226327616.png" },
+    { "id": "19927867155043904", "title": "代码宇宙 · 抽象", "resolution": "3K", "size_mb": 20.43, "page": "https://haowallpaper.com/homeViewLook/19927867155043904", "cover": "https://img.haowallpaper.com/cache_file/2026_10_28_file/19927820379903552.png" },
+    { "id": "18731222966128000", "title": "夜之城 · 迷雾", "resolution": "4K", "size_mb": 32.72, "page": "https://haowallpaper.com/homeViewLook/18731222966128000", "cover": "https://img.haowallpaper.com/cache_file/2026_03_31_file/18731122830200192.png" },
+    { "id": "17683913499397504", "title": "机器人 · 星云风暴", "resolution": "4K", "size_mb": 48.81, "page": "https://haowallpaper.com/homeViewLook/17683913499397504", "cover": "https://img.haowallpaper.com/cache_file/2025_09_27_file/17683843180121472.png" },
+    { "id": "17854190608436608", "title": "未来科技房间", "resolution": "4K", "size_mb": 18.84, "page": "https://haowallpaper.com/homeViewLook/17854190608436608", "cover": "https://img.haowallpaper.com/cache_file/2025_10_27_file/17854141070167424.png" }
+  ],
+  "hot_dynamic": [
+    { "title": "4K 爱心 · 猫咪双马尾", "page": "https://haowallpaper.com/homeViewLook/17603706209226112", "downloads": 758402, "size_mb": 39.05 },
+    { "title": "4K 水墨武士 · 蓝电长剑", "page": "https://haowallpaper.com/homeViewLook/17378194056924544", "downloads": 351315, "size_mb": 27.90 },
+    { "title": "2K 剪影 · 电锯人", "page": "https://haowallpaper.com/homeViewLook/17519014550228352", "downloads": 332405, "size_mb": 24.84 },
+    { "title": "4K 特写 · 银发五条悟", "page": "https://haowallpaper.com/homeViewLook/17815999759895936", "downloads": 242999, "size_mb": 11.55 },
+    { "title": "4K 下雪 · 海底菠萝屋", "page": "https://haowallpaper.com/homeViewLook/17854190607519104", "downloads": 121594, "size_mb": 43.64 },
+    { "title": "4K 科技感 · 经典标志黑底", "page": "https://haowallpaper.com/homeViewLook/17628036220767616", "downloads": 109041, "size_mb": 6.11 },
+    { "title": "2K 春日 · 白墙花枝", "page": "https://haowallpaper.com/homeViewLook/20078666455798848", "downloads": 14453, "size_mb": 22.88 },
+    { "title": "4K 可爱 · 奶龙暖光", "page": "https://haowallpaper.com/homeViewLook/20103876649375296", "downloads": 12151, "size_mb": 28.08 }
+  ],
+  "github_dynamic": [
+    { "file": "nature.mp4", "local": "01_自然山林_4K.mp4", "resolution": "3840x2160", "duration_s": 12.33, "size_mb": 12.0, "url": "https://media.githubusercontent.com/media/Game-Glide/glides-dotfiles/main/wallpapers/nature.mp4" },
+    { "file": "japanese_spring.mp4", "local": "02_日式春景_4K.mp4", "resolution": "3840x2160", "duration_s": 12.0, "size_mb": 14.7, "url": "https://media.githubusercontent.com/media/Game-Glide/glides-dotfiles/main/wallpapers/japanese_spring.mp4" },
+    { "file": "abandoned-train-station.mp4", "local": "03_废弃车站_1080P.mp4", "resolution": "1920x1080", "duration_s": 15.0, "size_mb": 19.2, "url": "https://media.githubusercontent.com/media/Game-Glide/glides-dotfiles/main/wallpapers/abandoned-train-station.mp4" },
+    { "file": "river.mp4", "local": "04_河流_1080P.mp4", "resolution": "1920x1080", "duration_s": 25.13, "size_mb": 7.9, "url": "https://media.githubusercontent.com/media/Game-Glide/glides-dotfiles/main/wallpapers/river.mp4" },
+    { "file": "sunset.mp4", "local": "05_日落_1080P.mp4", "resolution": "1920x1080", "duration_s": 44.57, "size_mb": 7.1, "codec": "hevc", "url": "https://media.githubusercontent.com/media/Game-Glide/glides-dotfiles/main/wallpapers/sunset.mp4" }
+  ],
+  "notes": {
+    "lfs": "github_dynamic 的 mp4 均为 Git LFS，raw.githubusercontent 只能拿到 132~135 字节指针，必须用 media.githubusercontent.com",
+    "copyright": "GitHub 素材版权归上游作者，仅索引不转载；哲风原片需本人过人机校验下载",
+    "local_dir": "D:\\哲风精选壁纸"
+  }
+}
